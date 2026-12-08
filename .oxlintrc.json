@@ -1,0 +1,10 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript"],
+  "rules": {
+    "no-unused-vars": ["error", { "argsIgnorePattern": "^_" }],
+    "typescript/consistent-type-imports": "error",
+    "no-console": ["error", { "allow": ["error"] }]
+  },
+  "ignorePatterns": ["dist/**", "coverage/**", "lib/**", "src/api/types.ts"]
+}

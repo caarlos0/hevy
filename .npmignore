@@ -6,4 +6,5 @@ docs/
 *.config.js
 tsconfig.json
 .editorconfig
+.oxlintrc.json
 .prettierrc.json

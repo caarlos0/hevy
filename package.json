@@ -22,7 +22,7 @@
     "dev": "tsx src/index.ts",
     "test": "vitest run",
     "test:watch": "vitest",
-    "lint": "eslint .",
+    "lint": "oxlint",
     "format": "prettier --write .",
     "prepublishOnly": "npm run lint && npm test && npm run build",
     "release": "./scripts/bump.sh"
@@ -47,9 +47,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.0.1",
-    "@typescript-eslint/eslint-plugin": "^8.0.0",
-    "@typescript-eslint/parser": "^8.0.0",
-    "eslint": "^10.3.0",
+    "oxlint": "^1.97.0",
     "prettier": "^3.3.0",
     "tsup": "^9.0.0",
     "tsx": "^4.16.0",
